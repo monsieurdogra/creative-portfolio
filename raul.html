@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study | Raul</title>
+<meta name="description" content="Automating a creator outreach campaign with a 9.1% reply rate.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b8a8f'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-family='Arial' font-size='28' font-weight='700' fill='white'%3ESD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/">Shubham Dogra</a>
+    <nav class="nav">
+      <a class="hide-sm" href="/#work">work</a>
+      <a class="hide-sm" href="https://shubhamdogra.com">shubhamdogra.com</a>
+      <a class="talk-link" href="mailto:sdg@shubhamdogra.com">let's talk</a>
+    </nav>
+  </div>
+</header>
+<article class="case-page">
+<a class="back-link" href="/#work">← back to work</a>
+<div class="case-article markdown-body">
+<h1>Automating a creator outreach campaign with a 9.1% reply rate</h1>
+<p><strong>I built the outreach process by hand first, refined it until my emails got replies, and only then handed it to AI agents. Sending went from one email every 10 minutes to one every 30 seconds, 20x faster, at a 9.1% reply rate across 175 emails. Since 8 December it runs by itself every evening.</strong></p>
+<table>
+<tr><td>Product</td><td>Raul, an iOS health and fitness coach that reads Apple Health data</td></tr>
+<tr><td>My role</td><td>Founder: strategy, copy, system design, every build decision</td></tr>
+<tr><td>Timeline</td><td>12 November to 8 December 2026, then running nightly</td></tr>
+<tr><td>Spend</td><td>No ad spend, no paid email tool, no API bill</td></tr>
+<tr><td>Result</td><td>20x faster sending, 175 emails, 16 replies, 9.1% reply rate</td></tr>
+</table>
+<h2>The problem</h2>
+<p>Raul went live on the App Store with 3 to 4 beta users and a target of €10k revenue by 31 December 2026. I am a solo founder with no ad budget and no sales team, so every user had to come from channels that cost time rather than money.</p>
+<p>Creator outreach was the obvious lever: people who already post their training data have audiences who care about recovery and readiness. But doing it by hand means hours a day finding creators, checking they fit, writing a personal opener, sending, tracking and following up. That workload does not scale for one person who is also building the product.</p>
+<h2>Getting the process right by hand</h2>
+<p>Automating a bad process only produces bad results faster, so I ran outreach manually until it worked.</p>
+<ol>
+<li><strong>Instagram DMs.</strong> I started by messaging creators directly. No replies.</li>
+<li><strong>Manual emails.</strong> I switched to email, written one by one, and replies started coming in.</li>
+<li><strong>My emails versus AI drafts.</strong> I compared AI-written emails with mine. Mine were more personal and more to the point, so I fed my best ones to Claude as the reference for tone, length and structure.</li>
+<li><strong>Proof before scale.</strong> I ran the reference-based emails until they got the replies my own did, then locked the process.</li>
+</ol>
+<p>The process that worked:</p>
+<ul>
+<li><strong>Who:</strong> micro creators with 1k to 20k followers who document their own training. No coaches, brands, pros or agencies.</li>
+<li><strong>What:</strong> an opener about one of their recent posts, the problem they have ("plenty of data, still guessing whether to push or back off"), and one clear offer: free access, their own commission link and setup help.</li>
+<li><strong>When:</strong> one short follow-up a few days later if there is no reply.</li>
+</ul>
+<h2>Scaling it with AI agents</h2>
+<p>Once the process worked by hand, I gave every step to AI agents with hard rules. The loop runs as one scheduled Claude task on my laptop each evening. It uses the tools I already had: Notion as the pipeline, my own mailbox for sending, and creator data from Firecrawl.</p>
+<figure class="markdown-figure"><img src="/assets/raul-loop.png" alt="Nightly outreach loop: 5 steps, 1 human touchpoint" loading="lazy" style="background:#fff;padding:1rem"></figure>
+<p>Every creator is one row in Notion, from first find to reply, so the agent always knows who was emailed, when, and what comes next. Sending through the real mailbox in the browser means no new email tool and no API bill.</p>
+<h2>Results</h2>
+<p>Sending went from one email every 10 minutes by hand to one every 30 seconds, 20x faster, without losing the personal touch that got replies. Across 175 emails the campaign got 16 replies, a 9.1% reply rate.</p>
+<p>The system now runs every evening without me: it checks replies, sends due follow-ups, sources and emails up to 20 new creators, and posts a summary to Notion.</p>
+<h2>Stack</h2>
+<table>
+<tr><td>Claude</td><td>AI agents, the nightly scheduled task, Claude in Chrome to send from my own mailbox</td></tr>
+<tr><td>Firecrawl data providers</td><td>Searching Instagram, TikTok and YouTube creators by niche, followers and recent posts</td></tr>
+<tr><td>Notion</td><td>Outreach pipeline (one row per creator) and the daily log</td></tr>
+<tr><td>Zoho Mail</td><td>Sending domain, with SPF, DKIM and DMARC set up for deliverability</td></tr>
+</table>
+</div>
+</article>
+<footer class="site-footer">
+  <div class="container">
+    <a href="mailto:sdg@shubhamdogra.com">sdg@shubhamdogra.com</a>
+    <a href="https://www.linkedin.com/in/shubham-dogra-532170252/">LinkedIn</a>
+    <a href="https://shubhamdogra.com">shubhamdogra.com</a>
+  </div>
+</footer>
+</body>
+</html>
