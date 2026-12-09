@@ -16,9 +16,9 @@
   <div class="container nav-wrap">
     <a class="brand" href="/">Shubham Dogra</a>
     <nav class="nav">
-      <a class="hide-sm" href="/#work">work</a>
-      <a class="hide-sm" href="https://shubhamdogra.com">shubhamdogra.com</a>
-      <a class="talk-link" href="mailto:sdg@shubhamdogra.com">let's talk</a>
+      <a href="/#work">work</a>
+      <div class="social-icons"><a href="https://www.linkedin.com/in/shubham-dogra-532170252/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5H3.56V20h3.38V8.5Zm.22-3.55A1.95 1.95 0 0 0 5.2 3 1.95 1.95 0 0 0 3.25 4.95c0 1.07.87 1.94 1.95 1.94 1.1 0 1.96-.87 1.96-1.94ZM20.75 13.42c0-3.33-1.78-4.88-4.16-4.88-1.92 0-2.78 1.06-3.26 1.8V8.5H9.95V20h3.38v-5.7c0-.3.02-.6.11-.81.24-.6.8-1.23 1.73-1.23 1.21 0 1.7.93 1.7 2.3V20H20.75v-6.58Z"></path></svg></a></div>
+      <a class="talk-link" href="#contact">let's talk</a>
     </nav>
   </div>
 </header>
@@ -30,12 +30,27 @@
 <h2>The decisions that mattered</h2><p><strong>Judging the work on cost per inquiry, not cost per sale.</strong> My scope ends when an inquiry lands in the dealer's inbox. The callback, the showroom visit and the sale belong to the owners and the sales team. Reporting ROAS or CAC from the ad account would claim credit for their work, so the headline number is the one paid search fully controls: what a rupee of spend buys in real buyer contact.</p><p><strong>Counting only real inquiries as conversions.</strong> A phone call, a WhatsApp enquiry from a car page, or a test-drive or contact form. Those are the only three routes into the dealer's lead system, so they're the only actions bidding is allowed to chase. A WhatsApp click records intent, not a sent message, so the prefilled text names the car and its link. The sales team can see which ad-driven car each chat came from.</p><p><strong>Advertising only luxury cars out of state.</strong> In the live campaigns for Tamil Nadu, Kerala and Andhra Pradesh, the account advertises only cars worth a trip to Bangalore. The dealer handles registration transfer and transport home.</p><h2>Before → after</h2><ul><li><strong>Before:</strong> buyers through word of mouth and aggregator listings, plus a short generic Google Ads run in Bangalore only</li><li><strong>After:</strong> an account generated from live stock, with one ad group per model, ads showing year, mileage and price, and campaigns across four states</li><li><strong>Click-through:</strong> 5.96%</li><li><strong>Click-to-inquiry:</strong> 2.34%</li><li><strong>Cost:</strong> Rs 50 average per click, about Rs 2,140 per inquiry</li><li><strong>At full budget:</strong> about 67,000 impressions, 4,000 clicks and 94 inquiries a month</li></ul><h2>Impact and what's next</h2><p>The inquiry rate shows the inventory-led structure works. On a rebuilt account with a young website, 2.34% of clicks become a call, chat or form about a specific car. Click-through is 5.96%, against a US automotive-for-sale median of 8.28%. That median comes from mature dealer accounts and is a direction, not a like-for-like target.</p><p>Cost per click is now the lever. At Rs 50 a click, an inquiry costs about Rs 2,140. At Rs 35, the same rate would bring it near Rs 1,500, and that's the goal for the next phase:</p><ul><li><strong>Prune search terms:</strong> weekly negative-keyword passes on rental, self-drive, new-car pricing, spare parts and job searches, which take clicks but never inquire</li><li><strong>Raise relevance to cut CPC:</strong> give every car page its own year, make, model and price in the title instead of the site's generic one, which lifts landing-page relevance in Google's quality scoring</li><li><strong>Move to Target CPA:</strong> once enough inquiries are tracked, bid on cost per inquiry and let Smart Bidding pay less for searches that rarely convert</li><li><strong>Feed lead quality back:</strong> a single qualified yes/no field in the dealer's lead system, uploaded to Google Ads weekly, so bidding learns which inquiries were real buyers</li><li><strong>Build the out-of-state page:</strong> a "Buying from another state" page on registration transfer, transport and video walkarounds, before out-of-state budget scales</li></ul><p>For a local dealer, Google Ads isn't a reach problem. It's an inventory problem. The next gain comes from paying less for the same buyers, not from finding more of them.</p><p><strong>Note:</strong> Results to date from a live engagement. The benchmark is US data from WordStream/LocaliQ 2026, via Digital Applied.</p>
 </div>
 </article>
-<footer class="site-footer">
-  <div class="container">
-    <a href="mailto:sdg@shubhamdogra.com">sdg@shubhamdogra.com</a>
-    <a href="https://www.linkedin.com/in/shubham-dogra-532170252/">LinkedIn</a>
-    <a href="https://shubhamdogra.com">shubhamdogra.com</a>
+<section id="contact" class="section contact">
+  <div class="container contact-wrap">
+    <h2 class="section-title">contact</h2>
+    <p>Want to talk product or growth? Let's chat.</p>
+    <form id="contactForm" class="contact-form" novalidate>
+      <label class="contact-form__field"><span>Name</span><input type="text" name="name" autocomplete="name" required></label>
+      <label class="contact-form__field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+      <label class="contact-form__field contact-form__field--full"><span>Message</span><textarea name="message" rows="5" required></textarea></label>
+      <div class="contact-form__actions">
+        <button class="btn contact-form__submit" type="submit">Send message</button>
+        <p id="contactFormStatus" class="contact-form__status" aria-live="polite"></p>
+      </div>
+    </form>
+    <div class="contact-links">
+      <div class="social-icons contact-socials">
+        <a href="mailto:sdg@shubhamdogra.com" aria-label="Email sdg@shubhamdogra.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 3.2V17h16V8.2l-7.45 5.15a1 1 0 0 1-1.1 0L4 8.2Zm1.25-1.2L12 11.66 18.75 7H5.25Z"></path></svg></a>
+        <a href="https://www.linkedin.com/in/shubham-dogra-532170252/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5H3.56V20h3.38V8.5Zm.22-3.55A1.95 1.95 0 0 0 5.2 3 1.95 1.95 0 0 0 3.25 4.95c0 1.07.87 1.94 1.95 1.94 1.1 0 1.96-.87 1.96-1.94ZM20.75 13.42c0-3.33-1.78-4.88-4.16-4.88-1.92 0-2.78 1.06-3.26 1.8V8.5H9.95V20h3.38v-5.7c0-.3.02-.6.11-.81.24-.6.8-1.23 1.73-1.23 1.21 0 1.7.93 1.7 2.3V20H20.75v-6.58Z"></path></svg></a>
+      </div>
+    </div>
   </div>
-</footer>
+</section>
+<script src="/script.js"></script>
 </body>
 </html>
